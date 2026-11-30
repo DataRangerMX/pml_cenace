@@ -4,197 +4,197 @@
     "sistema": "BCA",
     "gerencia": "BAJA CALIFORNIA",
     "nodos": 119,
-    "pml_promedio": 300.98,
-    "pml_max": 474.06,
-    "pml_min": 45.84
+    "pml_promedio": 531.25,
+    "pml_max": 1332.68,
+    "pml_min": 279.96
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "gerencia": "No Aplica",
     "nodos": 2,
-    "pml_promedio": 298.95,
-    "pml_max": 431.45,
-    "pml_min": 63.95
+    "pml_promedio": 527.25,
+    "pml_max": 1200.0,
+    "pml_min": 383.56
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "gerencia": "BAJA CALIFORNIA SUR",
     "nodos": 31,
-    "pml_promedio": 4880.1,
-    "pml_max": 6223.56,
-    "pml_min": 2929.69
+    "pml_promedio": 4845.42,
+    "pml_max": 6110.14,
+    "pml_min": 3657.15
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "CENTRAL",
     "nodos": 261,
-    "pml_promedio": 775.98,
-    "pml_max": 2232.47,
-    "pml_min": 72.59
+    "pml_promedio": 808.15,
+    "pml_max": 2319.35,
+    "pml_min": 447.33
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "NORESTE",
     "nodos": 311,
-    "pml_promedio": 416.02,
-    "pml_max": 1539.33,
-    "pml_min": -15.51
+    "pml_promedio": 658.92,
+    "pml_max": 2199.92,
+    "pml_min": 389.97
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "NOROESTE",
     "nodos": 217,
-    "pml_promedio": 269.56,
-    "pml_max": 1257.63,
-    "pml_min": -92.27
+    "pml_promedio": 504.68,
+    "pml_max": 1915.48,
+    "pml_min": 106.86
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "NORTE",
     "nodos": 269,
-    "pml_promedio": 363.43,
-    "pml_max": 1220.71,
-    "pml_min": -7.48
+    "pml_promedio": 587.41,
+    "pml_max": 1870.21,
+    "pml_min": 327.83
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "No Aplica",
     "nodos": 7,
-    "pml_promedio": 550.65,
-    "pml_max": 2413.58,
-    "pml_min": -0.32
+    "pml_promedio": 775.89,
+    "pml_max": 2905.0,
+    "pml_min": 360.68
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "OCCIDENTAL",
     "nodos": 732,
-    "pml_promedio": 519.08,
-    "pml_max": 1665.7,
-    "pml_min": -124.45
+    "pml_promedio": 764.66,
+    "pml_max": 2465.86,
+    "pml_min": 419.48
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "ORIENTAL",
     "nodos": 546,
-    "pml_promedio": 911.07,
-    "pml_max": 2621.36,
-    "pml_min": 395.63
+    "pml_promedio": 821.14,
+    "pml_max": 2784.11,
+    "pml_min": 6.76
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "gerencia": "PENINSULAR",
     "nodos": 115,
-    "pml_promedio": 954.73,
-    "pml_max": 2435.0,
-    "pml_min": 458.37
+    "pml_promedio": 971.18,
+    "pml_max": 8844.29,
+    "pml_min": 480.14
   },
   {
     "proceso": "MTR",
     "sistema": "BCA",
     "gerencia": "BAJA CALIFORNIA",
     "nodos": 119,
-    "pml_promedio": 428.88,
-    "pml_max": 586.76,
-    "pml_min": 381.17
+    "pml_promedio": 427.19,
+    "pml_max": 484.75,
+    "pml_min": 396.96
   },
   {
     "proceso": "MTR",
     "sistema": "BCA",
     "gerencia": "No Aplica",
     "nodos": 2,
-    "pml_promedio": 424.38,
-    "pml_max": 524.57,
-    "pml_min": 384.6
+    "pml_promedio": 423.52,
+    "pml_max": 438.1,
+    "pml_min": 404.35
   },
   {
     "proceso": "MTR",
     "sistema": "BCS",
     "gerencia": "BAJA CALIFORNIA SUR",
     "nodos": 31,
-    "pml_promedio": 5349.26,
-    "pml_max": 5950.54,
-    "pml_min": 4697.46
+    "pml_promedio": 5356.7,
+    "pml_max": 6079.1,
+    "pml_min": 4774.28
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "CENTRAL",
     "nodos": 261,
-    "pml_promedio": 840.47,
-    "pml_max": 1212.29,
-    "pml_min": 613.76
+    "pml_promedio": 896.29,
+    "pml_max": 2057.83,
+    "pml_min": 547.73
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "NORESTE",
     "nodos": 311,
-    "pml_promedio": 695.49,
-    "pml_max": 1005.01,
-    "pml_min": 590.28
+    "pml_promedio": 633.41,
+    "pml_max": 1666.53,
+    "pml_min": 438.47
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "NOROESTE",
     "nodos": 217,
-    "pml_promedio": 424.72,
-    "pml_max": 947.75,
-    "pml_min": -2.34
+    "pml_promedio": 474.96,
+    "pml_max": 1231.87,
+    "pml_min": 112.7
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "NORTE",
     "nodos": 269,
-    "pml_promedio": 572.07,
-    "pml_max": 1018.09,
-    "pml_min": 295.33
+    "pml_promedio": 557.4,
+    "pml_max": 1313.34,
+    "pml_min": 321.07
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "No Aplica",
     "nodos": 7,
-    "pml_promedio": 657.85,
-    "pml_max": 1022.45,
-    "pml_min": 342.13
+    "pml_promedio": 669.76,
+    "pml_max": 2117.01,
+    "pml_min": 357.05
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "OCCIDENTAL",
     "nodos": 732,
-    "pml_promedio": 803.27,
-    "pml_max": 1114.85,
-    "pml_min": 644.8
+    "pml_promedio": 748.64,
+    "pml_max": 1613.95,
+    "pml_min": 452.39
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "ORIENTAL",
     "nodos": 546,
-    "pml_promedio": 846.99,
-    "pml_max": 1231.72,
-    "pml_min": 682.38
+    "pml_promedio": 964.6,
+    "pml_max": 4526.04,
+    "pml_min": 191.78
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "gerencia": "PENINSULAR",
     "nodos": 115,
-    "pml_promedio": 868.13,
-    "pml_max": 1143.04,
-    "pml_min": 716.94
+    "pml_promedio": 964.79,
+    "pml_max": 2140.08,
+    "pml_min": 606.86
   }
 ]

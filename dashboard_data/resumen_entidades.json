@@ -4,34 +4,34 @@
     "sistema": "BCA",
     "entidad": "BAJA CALIFORNIA",
     "nodos": 112,
-    "pml_promedio": 544.41,
+    "pml_promedio": 493.34,
     "pml_max": 1648.33,
-    "pml_min": 366.21
+    "pml_min": 73.54
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "entidad": "No Aplica",
     "nodos": 2,
-    "pml_promedio": 539.58,
+    "pml_promedio": 488.77,
     "pml_max": 1500.0,
-    "pml_min": 421.84
+    "pml_min": 74.75
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "entidad": "SONORA",
     "nodos": 7,
-    "pml_promedio": 537.16,
+    "pml_promedio": 487.23,
     "pml_max": 1479.33,
-    "pml_min": 422.23
+    "pml_min": 74.82
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "entidad": "BAJA CALIFORNIA SUR",
     "nodos": 31,
-    "pml_promedio": 4677.34,
+    "pml_promedio": 4881.9,
     "pml_max": 6334.74,
     "pml_min": 2888.28
   },

@@ -1,11 +1,11 @@
 {
-  "actualizado_utc": "2026-12-03T22:19:39.343709+00:00",
+  "actualizado_utc": "2026-12-04T01:18:32.226726+00:00",
   "procesos": {
     "MDA": {
-      "fecha": "2026-12-03"
+      "fecha": "2026-12-04"
     },
     "MTR": {
-      "fecha": "2026-12-01"
+      "fecha": "2026-12-02"
     }
   },
   "sistemas": [
@@ -14,5 +14,5 @@
     "BCS"
   ],
   "nodos_catalogo": 2610,
-  "observaciones": 128928
+  "observaciones": 125280
 }

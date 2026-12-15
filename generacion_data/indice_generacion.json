@@ -583,6 +583,16 @@
       "archivo_fuente": "Generacion Liquidada_L0 SEN octubre 2026 v2026 11 14_05 00 01.csv",
       "archivo_json": "generacion_L0_SEN_2026-10.json",
       "sha256_csv": "5a0f847e1d70e14884497ec8ea3972a8c2700e166ade18d7d9fa0cbe5f107dcb"
+    },
+    {
+      "periodo": "2026-11",
+      "sistema": "SEN",
+      "liquidacion": "L0",
+      "horas": 721,
+      "total_mwh": 27349035.6169,
+      "archivo_fuente": "Generacion Liquidada_L0 SEN noviembre 2026 v2026 12 14_05 00 01.csv",
+      "archivo_json": "generacion_L0_SEN_2026-11.json",
+      "sha256_csv": "ab52cde8eaab977bf1fdac632fc6a030cd701b439d5b655de90d625e88493a23"
     }
   ]
 }

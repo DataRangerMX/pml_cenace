@@ -4,8 +4,8 @@
     "sistema": "BCA",
     "gerencia": "BAJA CALIFORNIA",
     "nodos": 119,
-    "pml_promedio": 503.2,
-    "pml_max": 768.94,
+    "pml_promedio": 550.07,
+    "pml_max": 1320.3,
     "pml_min": 382.14
   },
   {
@@ -13,8 +13,8 @@
     "sistema": "BCA",
     "gerencia": "No Aplica",
     "nodos": 2,
-    "pml_promedio": 497.68,
-    "pml_max": 697.6,
+    "pml_promedio": 544.16,
+    "pml_max": 1200.0,
     "pml_min": 417.45
   },
   {
@@ -22,8 +22,8 @@
     "sistema": "BCS",
     "gerencia": "BAJA CALIFORNIA SUR",
     "nodos": 31,
-    "pml_promedio": 4477.77,
-    "pml_max": 6689.68,
+    "pml_promedio": 4575.14,
+    "pml_max": 7401.84,
     "pml_min": 2167.63
   },
   {

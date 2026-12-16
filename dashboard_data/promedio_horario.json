@@ -3,649 +3,649 @@
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 1,
-    "pml": 461.87,
-    "energia": 460.13,
-    "perdidas": 1.74,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
-    "hora": 2,
-    "pml": 441.73,
-    "energia": 439.92,
-    "perdidas": 1.81,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
-    "hora": 3,
-    "pml": 438.84,
-    "energia": 436.92,
-    "perdidas": 1.91,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
-    "hora": 4,
-    "pml": 432.61,
-    "energia": 430.58,
-    "perdidas": 2.03,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
-    "hora": 5,
-    "pml": 438.9,
-    "energia": 436.86,
-    "perdidas": 2.04,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
-    "hora": 6,
-    "pml": 450.38,
-    "energia": 448.24,
+    "pml": 481.82,
+    "energia": 479.69,
     "perdidas": 2.13,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
+    "hora": 2,
+    "pml": 453.53,
+    "energia": 451.4,
+    "perdidas": 2.14,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
+    "hora": 3,
+    "pml": 452.93,
+    "energia": 450.71,
+    "perdidas": 2.22,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
+    "hora": 4,
+    "pml": 440.73,
+    "energia": 438.47,
+    "perdidas": 2.26,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
+    "hora": 5,
+    "pml": 452.93,
+    "energia": 450.65,
+    "perdidas": 2.28,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
+    "hora": 6,
+    "pml": 465.15,
+    "energia": 462.72,
+    "perdidas": 2.43,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
     "hora": 7,
-    "pml": 464.16,
-    "energia": 462.57,
-    "perdidas": 1.59,
+    "pml": 471.71,
+    "energia": 470.08,
+    "perdidas": 1.62,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 8,
-    "pml": 466.59,
-    "energia": 465.31,
-    "perdidas": 1.28,
+    "pml": 469.33,
+    "energia": 467.94,
+    "perdidas": 1.39,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 9,
-    "pml": 463.33,
-    "energia": 462.55,
-    "perdidas": 0.79,
+    "pml": 470.86,
+    "energia": 470.25,
+    "perdidas": 0.6,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 10,
-    "pml": 461.96,
-    "energia": 461.44,
-    "perdidas": 0.51,
+    "pml": 470.78,
+    "energia": 470.35,
+    "perdidas": 0.43,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 11,
-    "pml": 462.24,
-    "energia": 461.9,
-    "perdidas": 0.33,
+    "pml": 470.91,
+    "energia": 470.62,
+    "perdidas": 0.29,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 12,
-    "pml": 463.14,
-    "energia": 462.84,
-    "perdidas": 0.31,
+    "pml": 471.42,
+    "energia": 471.23,
+    "perdidas": 0.2,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 13,
-    "pml": 463.02,
-    "energia": 462.23,
+    "pml": 465.85,
+    "energia": 464.86,
+    "perdidas": 0.99,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
+    "hora": 14,
+    "pml": 467.6,
+    "energia": 466.68,
+    "perdidas": 0.92,
+    "congestion": 0.0
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCA",
+    "hora": 15,
+    "pml": 467.96,
+    "energia": 467.17,
     "perdidas": 0.79,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
-    "hora": 14,
-    "pml": 466.24,
-    "energia": 465.54,
-    "perdidas": 0.7,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
-    "hora": 15,
-    "pml": 466.53,
-    "energia": 465.92,
-    "perdidas": 0.61,
-    "congestion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCA",
     "hora": 16,
-    "pml": 549.67,
-    "energia": 548.22,
-    "perdidas": 1.45,
+    "pml": 603.63,
+    "energia": 602.39,
+    "perdidas": 1.24,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 17,
-    "pml": 773.43,
-    "energia": 770.16,
-    "perdidas": 3.26,
+    "pml": 899.5,
+    "energia": 896.76,
+    "perdidas": 2.73,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 18,
-    "pml": 774.79,
-    "energia": 771.47,
-    "perdidas": 3.32,
+    "pml": 901.79,
+    "energia": 899.11,
+    "perdidas": 2.67,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 19,
-    "pml": 783.95,
-    "energia": 780.59,
-    "perdidas": 3.36,
+    "pml": 920.21,
+    "energia": 917.5,
+    "perdidas": 2.71,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 20,
-    "pml": 950.55,
-    "energia": 946.29,
-    "perdidas": 4.26,
+    "pml": 1201.41,
+    "energia": 1197.63,
+    "perdidas": 3.78,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 21,
-    "pml": 805.38,
-    "energia": 802.24,
-    "perdidas": 3.15,
+    "pml": 937.93,
+    "energia": 935.4,
+    "perdidas": 2.53,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 22,
-    "pml": 640.93,
-    "energia": 638.27,
-    "perdidas": 2.65,
+    "pml": 684.51,
+    "energia": 682.28,
+    "perdidas": 2.23,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 23,
-    "pml": 561.82,
-    "energia": 559.75,
-    "perdidas": 2.08,
+    "pml": 636.33,
+    "energia": 634.39,
+    "perdidas": 1.94,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "hora": 24,
-    "pml": 517.26,
-    "energia": 515.36,
-    "perdidas": 1.91,
+    "pml": 565.12,
+    "energia": 563.54,
+    "perdidas": 1.58,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 1,
-    "pml": 4713.22,
-    "energia": 4719.04,
-    "perdidas": -5.83,
+    "pml": 4903.56,
+    "energia": 4903.05,
+    "perdidas": 0.52,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 2,
-    "pml": 3680.86,
-    "energia": 3689.16,
-    "perdidas": -8.31,
+    "pml": 3028.85,
+    "energia": 3028.4,
+    "perdidas": 0.45,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 3,
-    "pml": 4444.31,
-    "energia": 4450.54,
-    "perdidas": -6.22,
+    "pml": 4402.97,
+    "energia": 4405.51,
+    "perdidas": -2.54,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 4,
-    "pml": 3768.44,
-    "energia": 3776.86,
-    "perdidas": -8.43,
+    "pml": 4375.0,
+    "energia": 4378.16,
+    "perdidas": -3.16,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 5,
-    "pml": 3767.38,
-    "energia": 3775.33,
-    "perdidas": -7.95,
+    "pml": 4375.45,
+    "energia": 4378.46,
+    "perdidas": -3.01,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 6,
-    "pml": 3738.98,
-    "energia": 3742.7,
-    "perdidas": -3.72,
+    "pml": 2858.91,
+    "energia": 2851.51,
+    "perdidas": 7.39,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 7,
-    "pml": 4804.02,
-    "energia": 4800.27,
-    "perdidas": 3.75,
+    "pml": 4908.0,
+    "energia": 4900.6,
+    "perdidas": 7.4,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 8,
-    "pml": 3920.15,
-    "energia": 3912.02,
-    "perdidas": 8.13,
+    "pml": 4765.59,
+    "energia": 4751.11,
+    "perdidas": 14.48,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 9,
-    "pml": 4465.99,
-    "energia": 4502.43,
-    "perdidas": -36.44,
+    "pml": 4337.92,
+    "energia": 4364.4,
+    "perdidas": -26.48,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 10,
-    "pml": 4417.3,
-    "energia": 4456.76,
-    "perdidas": -39.46,
+    "pml": 4363.88,
+    "energia": 4403.65,
+    "perdidas": -39.77,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 11,
-    "pml": 4106.28,
-    "energia": 2828.37,
-    "perdidas": -19.43,
-    "congestion": 1297.34
+    "pml": 4241.87,
+    "energia": 3316.06,
+    "perdidas": -30.2,
+    "congestion": 956.01
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 12,
-    "pml": 4346.4,
-    "energia": 3296.82,
-    "perdidas": -24.03,
-    "congestion": 1073.61
+    "pml": 4933.41,
+    "energia": 4131.75,
+    "perdidas": -38.23,
+    "congestion": 839.88
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 13,
-    "pml": 4240.56,
-    "energia": 2851.89,
-    "perdidas": -15.87,
-    "congestion": 1404.54
+    "pml": 4439.9,
+    "energia": 3001.48,
+    "perdidas": -19.36,
+    "congestion": 1457.78
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 14,
-    "pml": 4382.48,
-    "energia": 2869.1,
-    "perdidas": -16.8,
-    "congestion": 1530.17
+    "pml": 4540.55,
+    "energia": 2844.9,
+    "perdidas": -13.21,
+    "congestion": 1708.85
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 15,
-    "pml": 4201.42,
-    "energia": 4243.0,
-    "perdidas": -41.58,
+    "pml": 4539.02,
+    "energia": 4575.82,
+    "perdidas": -36.8,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 16,
-    "pml": 4652.95,
-    "energia": 4695.22,
-    "perdidas": -42.27,
+    "pml": 5224.09,
+    "energia": 5266.17,
+    "perdidas": -42.08,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 17,
-    "pml": 4856.32,
-    "energia": 4894.47,
-    "perdidas": -38.15,
+    "pml": 5156.61,
+    "energia": 5179.34,
+    "perdidas": -22.74,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 18,
-    "pml": 5180.59,
-    "energia": 5192.76,
-    "perdidas": -12.17,
+    "pml": 5135.21,
+    "energia": 5144.33,
+    "perdidas": -9.12,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 19,
-    "pml": 5435.32,
-    "energia": 5448.6,
-    "perdidas": -13.28,
+    "pml": 5327.73,
+    "energia": 5337.91,
+    "perdidas": -10.18,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 20,
-    "pml": 5317.59,
-    "energia": 5330.21,
-    "perdidas": -12.63,
+    "pml": 5310.1,
+    "energia": 5318.12,
+    "perdidas": -8.01,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 21,
-    "pml": 5323.7,
-    "energia": 5341.06,
-    "perdidas": -17.36,
+    "pml": 5309.29,
+    "energia": 5321.67,
+    "perdidas": -12.39,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 22,
-    "pml": 5408.93,
-    "energia": 5426.87,
-    "perdidas": -17.94,
+    "pml": 5342.76,
+    "energia": 5360.56,
+    "perdidas": -17.8,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 23,
-    "pml": 5375.15,
-    "energia": 5393.89,
-    "perdidas": -18.73,
+    "pml": 5120.72,
+    "energia": 5148.47,
+    "perdidas": -27.75,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "hora": 24,
-    "pml": 5255.13,
-    "energia": 5260.34,
-    "perdidas": -5.21,
+    "pml": 5199.08,
+    "energia": 5203.59,
+    "perdidas": -4.51,
     "congestion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 1,
-    "pml": 824.04,
-    "energia": 891.2,
-    "perdidas": -8.98,
-    "congestion": -58.18
+    "pml": 742.94,
+    "energia": 779.4,
+    "perdidas": -14.58,
+    "congestion": -21.88
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 2,
-    "pml": 670.89,
-    "energia": 684.65,
-    "perdidas": -8.32,
-    "congestion": -5.44
+    "pml": 590.8,
+    "energia": 600.23,
+    "perdidas": -8.35,
+    "congestion": -1.07
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 3,
-    "pml": 547.44,
-    "energia": 543.52,
-    "perdidas": -3.82,
-    "congestion": 7.73
+    "pml": 577.31,
+    "energia": 585.14,
+    "perdidas": -8.61,
+    "congestion": 0.78
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 4,
-    "pml": 521.11,
-    "energia": 518.71,
-    "perdidas": -8.0,
-    "congestion": 10.4
+    "pml": 531.9,
+    "energia": 539.19,
+    "perdidas": -8.09,
+    "congestion": 0.81
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 5,
-    "pml": 510.46,
-    "energia": 508.97,
-    "perdidas": -7.78,
-    "congestion": 9.27
+    "pml": 532.28,
+    "energia": 540.12,
+    "perdidas": -8.65,
+    "congestion": 0.81
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 6,
-    "pml": 570.59,
-    "energia": 576.59,
-    "perdidas": -8.5,
-    "congestion": 2.51
+    "pml": 565.46,
+    "energia": 572.69,
+    "perdidas": -8.02,
+    "congestion": 0.79
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 7,
-    "pml": 702.1,
-    "energia": 750.17,
-    "perdidas": -14.26,
-    "congestion": -33.81
+    "pml": 688.31,
+    "energia": 714.79,
+    "perdidas": -15.14,
+    "congestion": -11.35
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 8,
-    "pml": 793.48,
-    "energia": 834.43,
-    "perdidas": -17.82,
-    "congestion": -23.13
+    "pml": 893.69,
+    "energia": 998.65,
+    "perdidas": -20.48,
+    "congestion": -84.49
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 9,
-    "pml": 682.42,
-    "energia": 706.88,
-    "perdidas": -12.26,
-    "congestion": -12.2
+    "pml": 715.72,
+    "energia": 764.21,
+    "perdidas": -10.69,
+    "congestion": -37.8
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 10,
-    "pml": 661.2,
-    "energia": 693.98,
-    "perdidas": -8.36,
-    "congestion": -24.42
+    "pml": 671.13,
+    "energia": 695.51,
+    "perdidas": -8.44,
+    "congestion": -15.94
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 11,
-    "pml": 629.23,
-    "energia": 660.81,
-    "perdidas": -12.15,
-    "congestion": -19.43
+    "pml": 592.31,
+    "energia": 608.18,
+    "perdidas": -11.31,
+    "congestion": -4.56
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 12,
-    "pml": 639.49,
+    "pml": 636.58,
+    "energia": 547.49,
+    "perdidas": -12.44,
+    "congestion": 101.53
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "SIN",
+    "hora": 13,
+    "pml": 695.01,
+    "energia": 591.89,
+    "perdidas": -13.73,
+    "congestion": 116.84
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "SIN",
+    "hora": 14,
+    "pml": 665.47,
+    "energia": 588.22,
+    "perdidas": -13.73,
+    "congestion": 90.97
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "SIN",
+    "hora": 15,
+    "pml": 640.63,
+    "energia": 569.42,
+    "perdidas": -13.31,
+    "congestion": 84.53
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "SIN",
+    "hora": 16,
+    "pml": 667.26,
     "energia": 647.84,
-    "perdidas": -11.9,
-    "congestion": 3.54
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "SIN",
-    "hora": 13,
-    "pml": 733.39,
-    "energia": 671.04,
-    "perdidas": -13.35,
-    "congestion": 75.69
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "SIN",
-    "hora": 14,
-    "pml": 761.47,
-    "energia": 689.12,
-    "perdidas": -13.14,
-    "congestion": 85.48
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "SIN",
-    "hora": 15,
-    "pml": 640.79,
-    "energia": 668.89,
-    "perdidas": -10.24,
-    "congestion": -17.86
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "SIN",
-    "hora": 16,
-    "pml": 860.37,
-    "energia": 859.92,
-    "perdidas": -17.91,
-    "congestion": 18.37
+    "perdidas": -13.71,
+    "congestion": 33.13
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 17,
-    "pml": 1205.52,
-    "energia": 1336.73,
-    "perdidas": -28.47,
-    "congestion": -102.73
+    "pml": 881.16,
+    "energia": 939.74,
+    "perdidas": -26.51,
+    "congestion": -32.08
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 18,
-    "pml": 1415.53,
-    "energia": 1625.73,
-    "perdidas": -44.79,
-    "congestion": -165.41
+    "pml": 2163.7,
+    "energia": 2693.13,
+    "perdidas": -83.34,
+    "congestion": -446.09
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 19,
-    "pml": 1894.82,
-    "energia": 2258.45,
-    "perdidas": -73.99,
-    "congestion": -289.65
+    "pml": 1793.37,
+    "energia": 2173.79,
+    "perdidas": -63.88,
+    "congestion": -316.54
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 20,
-    "pml": 2053.56,
-    "energia": 2415.46,
-    "perdidas": -68.51,
-    "congestion": -293.39
+    "pml": 1900.78,
+    "energia": 2316.18,
+    "perdidas": -75.15,
+    "congestion": -340.25
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 21,
-    "pml": 1223.6,
-    "energia": 1453.75,
-    "perdidas": -41.02,
-    "congestion": -189.13
+    "pml": 995.1,
+    "energia": 1073.18,
+    "perdidas": -33.71,
+    "congestion": -44.36
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 22,
-    "pml": 1958.0,
-    "energia": 2390.85,
-    "perdidas": -64.41,
-    "congestion": -368.45
+    "pml": 1159.93,
+    "energia": 1259.56,
+    "perdidas": -36.55,
+    "congestion": -63.08
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 23,
-    "pml": 1861.55,
-    "energia": 2315.28,
-    "perdidas": -49.41,
-    "congestion": -404.31
+    "pml": 1482.73,
+    "energia": 1629.01,
+    "perdidas": -42.16,
+    "congestion": -104.12
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "hora": 24,
-    "pml": 712.38,
-    "energia": 747.52,
-    "perdidas": -15.48,
-    "congestion": -19.66
+    "pml": 840.55,
+    "energia": 899.3,
+    "perdidas": -22.09,
+    "congestion": -36.66
   },
   {
     "proceso": "MTR",

@@ -4,629 +4,629 @@
     "sistema": "BCA",
     "entidad": "BAJA CALIFORNIA",
     "nodos": 112,
-    "pml_promedio": 704.49,
-    "pml_max": 1635.61,
-    "pml_min": 252.44
+    "pml_promedio": 543.9,
+    "pml_max": 863.22,
+    "pml_min": 259.72
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "entidad": "No Aplica",
     "nodos": 2,
-    "pml_promedio": 700.08,
-    "pml_max": 1500.0,
-    "pml_min": 412.97
+    "pml_promedio": 539.92,
+    "pml_max": 795.63,
+    "pml_min": 348.89
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "entidad": "SONORA",
     "nodos": 7,
-    "pml_promedio": 706.17,
-    "pml_max": 1518.44,
-    "pml_min": 415.35
+    "pml_promedio": 545.83,
+    "pml_max": 806.14,
+    "pml_min": 344.51
   },
   {
     "proceso": "MDA",
     "sistema": "BCS",
     "entidad": "BAJA CALIFORNIA SUR",
     "nodos": 31,
-    "pml_promedio": 5362.27,
-    "pml_max": 6290.14,
-    "pml_min": 4417.62
+    "pml_promedio": 4311.39,
+    "pml_max": 5616.71,
+    "pml_min": 2748.75
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "AGUASCALIENTES",
     "nodos": 44,
-    "pml_promedio": 533.8,
-    "pml_max": 906.56,
-    "pml_min": 314.35
+    "pml_promedio": 738.74,
+    "pml_max": 2443.31,
+    "pml_min": 251.47
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "CAMPECHE",
     "nodos": 22,
-    "pml_promedio": 766.7,
-    "pml_max": 1315.4,
-    "pml_min": 488.83
+    "pml_promedio": 1669.15,
+    "pml_max": 4940.71,
+    "pml_min": 610.34
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "CHIAPAS",
     "nodos": 62,
-    "pml_promedio": 771.23,
-    "pml_max": 1403.2,
-    "pml_min": 482.34
+    "pml_promedio": 1680.04,
+    "pml_max": 5070.93,
+    "pml_min": 618.39
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "CHIHUAHUA",
     "nodos": 171,
-    "pml_promedio": 408.51,
-    "pml_max": 657.67,
-    "pml_min": 138.62
+    "pml_promedio": 449.09,
+    "pml_max": 1524.12,
+    "pml_min": 137.07
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "CIUDAD DE MEXICO",
     "nodos": 55,
-    "pml_promedio": 745.71,
-    "pml_max": 1298.61,
-    "pml_min": 460.12
+    "pml_promedio": 1595.27,
+    "pml_max": 4511.98,
+    "pml_min": 607.03
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "COAHUILA DE ZARAGOZA",
     "nodos": 86,
-    "pml_promedio": 482.64,
-    "pml_max": 768.48,
-    "pml_min": 227.9
+    "pml_promedio": 556.64,
+    "pml_max": 1881.86,
+    "pml_min": 204.34
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "COLIMA",
     "nodos": 27,
-    "pml_promedio": 576.21,
-    "pml_max": 1019.85,
-    "pml_min": 435.65
+    "pml_promedio": 917.63,
+    "pml_max": 3105.74,
+    "pml_min": 406.07
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "DURANGO",
     "nodos": 59,
-    "pml_promedio": 478.61,
-    "pml_max": 814.26,
-    "pml_min": 178.56
+    "pml_promedio": 572.57,
+    "pml_max": 2122.17,
+    "pml_min": 161.61
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "GUANAJUATO",
     "nodos": 156,
-    "pml_promedio": 514.53,
-    "pml_max": 4609.13,
-    "pml_min": -306.27
+    "pml_promedio": 778.94,
+    "pml_max": 8286.4,
+    "pml_min": -212.09
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "GUERRERO",
     "nodos": 73,
-    "pml_promedio": 762.05,
-    "pml_max": 1471.04,
-    "pml_min": 467.78
+    "pml_promedio": 1591.38,
+    "pml_max": 4696.66,
+    "pml_min": 578.64
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "HIDALGO",
     "nodos": 37,
-    "pml_promedio": 874.39,
-    "pml_max": 3836.87,
-    "pml_min": 450.04
+    "pml_promedio": 1318.99,
+    "pml_max": 6972.38,
+    "pml_min": -556.78
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "JALISCO",
     "nodos": 177,
-    "pml_promedio": 574.86,
-    "pml_max": 1042.81,
-    "pml_min": -219.69
+    "pml_promedio": 891.12,
+    "pml_max": 3731.95,
+    "pml_min": -154.72
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "MEXICO",
     "nodos": 143,
-    "pml_promedio": 748.2,
-    "pml_max": 2268.81,
-    "pml_min": 457.35
+    "pml_promedio": 1557.18,
+    "pml_max": 5119.7,
+    "pml_min": -445.19
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "MICHOACAN DE OCAMPO",
     "nodos": 115,
-    "pml_promedio": 617.91,
-    "pml_max": 1349.22,
-    "pml_min": 439.14
+    "pml_promedio": 1089.94,
+    "pml_max": 3947.18,
+    "pml_min": 402.73
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "MORELOS",
     "nodos": 27,
-    "pml_promedio": 740.19,
-    "pml_max": 1287.8,
-    "pml_min": 466.43
+    "pml_promedio": 1622.57,
+    "pml_max": 4340.71,
+    "pml_min": 607.57
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "NAYARIT",
     "nodos": 27,
-    "pml_promedio": 575.91,
-    "pml_max": 1047.96,
-    "pml_min": 422.17
+    "pml_promedio": 884.78,
+    "pml_max": 2573.71,
+    "pml_min": 389.94
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "NUEVO LEON",
     "nodos": 140,
-    "pml_promedio": 487.15,
-    "pml_max": 790.71,
-    "pml_min": 362.87
+    "pml_promedio": 548.53,
+    "pml_max": 1493.15,
+    "pml_min": 320.98
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "No Aplica",
     "nodos": 7,
-    "pml_promedio": 677.6,
-    "pml_max": 3054.11,
-    "pml_min": 164.55
+    "pml_promedio": 912.45,
+    "pml_max": 4952.43,
+    "pml_min": 170.94
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "OAXACA",
     "nodos": 67,
-    "pml_promedio": 767.71,
-    "pml_max": 1492.79,
-    "pml_min": 464.11
+    "pml_promedio": 1681.42,
+    "pml_max": 5133.7,
+    "pml_min": 613.42
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "PUEBLA",
     "nodos": 84,
-    "pml_promedio": 732.06,
-    "pml_max": 1362.32,
-    "pml_min": 450.95
+    "pml_promedio": 1575.52,
+    "pml_max": 5194.39,
+    "pml_min": 450.25
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "QUERETARO",
     "nodos": 70,
-    "pml_promedio": 933.72,
-    "pml_max": 4979.93,
-    "pml_min": -219.74
+    "pml_promedio": 1326.31,
+    "pml_max": 8610.56,
+    "pml_min": -154.73
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "QUINTANA ROO",
     "nodos": 47,
-    "pml_promedio": 776.09,
-    "pml_max": 1352.88,
-    "pml_min": 490.15
+    "pml_promedio": 1820.68,
+    "pml_max": 7879.92,
+    "pml_min": 619.94
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "SAN LUIS POTOSI",
     "nodos": 99,
-    "pml_promedio": 496.93,
-    "pml_max": 1036.49,
-    "pml_min": 221.23
+    "pml_promedio": 587.39,
+    "pml_max": 2414.83,
+    "pml_min": 146.25
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "SINALOA",
     "nodos": 69,
-    "pml_promedio": 398.97,
-    "pml_max": 724.09,
-    "pml_min": 24.96
+    "pml_promedio": 454.87,
+    "pml_max": 2122.94,
+    "pml_min": 43.53
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "SONORA",
     "nodos": 148,
-    "pml_promedio": 355.09,
-    "pml_max": 502.78,
-    "pml_min": -8.67
+    "pml_promedio": 381.7,
+    "pml_max": 1318.09,
+    "pml_min": 1.28
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "TABASCO",
     "nodos": 51,
-    "pml_promedio": 753.86,
-    "pml_max": 1329.35,
-    "pml_min": 483.55
+    "pml_promedio": 1657.97,
+    "pml_max": 4969.51,
+    "pml_min": 620.43
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "TAMAULIPAS",
     "nodos": 101,
-    "pml_promedio": 504.99,
-    "pml_max": 937.11,
-    "pml_min": 361.7
+    "pml_promedio": 530.25,
+    "pml_max": 1336.98,
+    "pml_min": 291.57
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "TLAXCALA",
     "nodos": 34,
-    "pml_promedio": 730.96,
-    "pml_max": 1273.78,
-    "pml_min": 463.35
+    "pml_promedio": 1593.25,
+    "pml_max": 5210.5,
+    "pml_min": 596.82
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
     "nodos": 167,
-    "pml_promedio": 714.88,
-    "pml_max": 1297.36,
-    "pml_min": 429.33
+    "pml_promedio": 1520.75,
+    "pml_max": 5004.54,
+    "pml_min": 117.75
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "YUCATAN",
     "nodos": 46,
-    "pml_promedio": 752.04,
-    "pml_max": 1318.68,
-    "pml_min": 471.93
+    "pml_promedio": 1660.51,
+    "pml_max": 4939.73,
+    "pml_min": 595.84
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "entidad": "ZACATECAS",
     "nodos": 47,
-    "pml_promedio": 534.78,
-    "pml_max": 891.31,
-    "pml_min": 214.61
+    "pml_promedio": 725.41,
+    "pml_max": 2581.55,
+    "pml_min": 196.3
   },
   {
     "proceso": "MTR",
     "sistema": "BCA",
     "entidad": "BAJA CALIFORNIA",
     "nodos": 112,
-    "pml_promedio": 492.57,
-    "pml_max": 573.36,
-    "pml_min": 463.29
+    "pml_promedio": 477.3,
+    "pml_max": 902.72,
+    "pml_min": 63.55
   },
   {
     "proceso": "MTR",
     "sistema": "BCA",
     "entidad": "No Aplica",
     "nodos": 2,
-    "pml_promedio": 487.34,
-    "pml_max": 529.87,
-    "pml_min": 470.74
+    "pml_promedio": 473.12,
+    "pml_max": 835.69,
+    "pml_min": 64.26
   },
   {
     "proceso": "MTR",
     "sistema": "BCA",
     "entidad": "SONORA",
     "nodos": 7,
-    "pml_promedio": 485.76,
-    "pml_max": 527.55,
-    "pml_min": 460.72
+    "pml_promedio": 475.72,
+    "pml_max": 839.34,
+    "pml_min": 63.89
   },
   {
     "proceso": "MTR",
     "sistema": "BCS",
     "entidad": "BAJA CALIFORNIA SUR",
     "nodos": 31,
-    "pml_promedio": 4525.19,
-    "pml_max": 5588.58,
-    "pml_min": 3860.67
+    "pml_promedio": 4907.44,
+    "pml_max": 6022.05,
+    "pml_min": 3734.03
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "AGUASCALIENTES",
     "nodos": 44,
-    "pml_promedio": 1051.63,
-    "pml_max": 1324.04,
-    "pml_min": 956.7
+    "pml_promedio": 600.3,
+    "pml_max": 851.58,
+    "pml_min": 495.52
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "CAMPECHE",
     "nodos": 22,
-    "pml_promedio": 1088.84,
-    "pml_max": 1271.7,
-    "pml_min": 972.0
+    "pml_promedio": 655.4,
+    "pml_max": 925.5,
+    "pml_min": 499.41
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "CHIAPAS",
     "nodos": 62,
-    "pml_promedio": 1107.95,
-    "pml_max": 1390.32,
-    "pml_min": 978.9
+    "pml_promedio": 655.12,
+    "pml_max": 987.01,
+    "pml_min": 509.21
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "CHIHUAHUA",
     "nodos": 171,
-    "pml_promedio": 541.91,
-    "pml_max": 962.09,
-    "pml_min": 294.67
+    "pml_promedio": 383.06,
+    "pml_max": 649.62,
+    "pml_min": 23.8
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "CIUDAD DE MEXICO",
     "nodos": 55,
-    "pml_promedio": 1087.3,
-    "pml_max": 1235.57,
-    "pml_min": 974.41
+    "pml_promedio": 627.65,
+    "pml_max": 855.66,
+    "pml_min": 515.41
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "COAHUILA DE ZARAGOZA",
     "nodos": 86,
-    "pml_promedio": 924.26,
-    "pml_max": 1142.39,
-    "pml_min": 466.62
+    "pml_promedio": 555.74,
+    "pml_max": 794.85,
+    "pml_min": 29.07
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "COLIMA",
     "nodos": 27,
-    "pml_promedio": 1052.85,
-    "pml_max": 1262.84,
-    "pml_min": 934.11
+    "pml_promedio": 599.37,
+    "pml_max": 853.16,
+    "pml_min": 494.4
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "DURANGO",
     "nodos": 59,
-    "pml_promedio": 915.68,
-    "pml_max": 1182.97,
-    "pml_min": 525.63
+    "pml_promedio": 557.21,
+    "pml_max": 836.5,
+    "pml_min": 0.03
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "GUANAJUATO",
     "nodos": 156,
-    "pml_promedio": 1063.3,
-    "pml_max": 1227.4,
-    "pml_min": 941.95
+    "pml_promedio": 611.13,
+    "pml_max": 910.54,
+    "pml_min": 502.09
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "GUERRERO",
     "nodos": 73,
-    "pml_promedio": 1166.3,
-    "pml_max": 1536.28,
-    "pml_min": 987.58
+    "pml_promedio": 676.83,
+    "pml_max": 1071.34,
+    "pml_min": 528.5
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "HIDALGO",
     "nodos": 37,
-    "pml_promedio": 1088.22,
-    "pml_max": 1334.53,
-    "pml_min": 957.26
+    "pml_promedio": 629.04,
+    "pml_max": 920.52,
+    "pml_min": 509.54
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "JALISCO",
     "nodos": 177,
-    "pml_promedio": 1072.54,
-    "pml_max": 1324.06,
-    "pml_min": 935.78
+    "pml_promedio": 606.24,
+    "pml_max": 851.59,
+    "pml_min": 493.22
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "MEXICO",
     "nodos": 143,
-    "pml_promedio": 1090.5,
-    "pml_max": 1259.67,
-    "pml_min": 968.45
+    "pml_promedio": 629.57,
+    "pml_max": 870.56,
+    "pml_min": 512.48
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "MICHOACAN DE OCAMPO",
     "nodos": 115,
-    "pml_promedio": 1090.19,
-    "pml_max": 1393.05,
-    "pml_min": 916.97
+    "pml_promedio": 623.78,
+    "pml_max": 929.81,
+    "pml_min": 495.88
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "MORELOS",
     "nodos": 27,
-    "pml_promedio": 1091.84,
-    "pml_max": 1261.65,
-    "pml_min": 982.23
+    "pml_promedio": 631.42,
+    "pml_max": 871.95,
+    "pml_min": 519.98
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "NAYARIT",
     "nodos": 27,
-    "pml_promedio": 1052.22,
-    "pml_max": 1307.05,
-    "pml_min": 920.69
+    "pml_promedio": 588.59,
+    "pml_max": 799.58,
+    "pml_min": 484.58
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "NUEVO LEON",
     "nodos": 140,
-    "pml_promedio": 932.93,
-    "pml_max": 1052.36,
-    "pml_min": 863.96
+    "pml_promedio": 553.39,
+    "pml_max": 733.47,
+    "pml_min": 461.63
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "No Aplica",
     "nodos": 7,
-    "pml_promedio": 838.66,
-    "pml_max": 1280.71,
-    "pml_min": 377.78
+    "pml_promedio": 522.69,
+    "pml_max": 934.41,
+    "pml_min": 45.99
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "OAXACA",
     "nodos": 67,
-    "pml_promedio": 1102.4,
-    "pml_max": 1550.03,
-    "pml_min": 934.94
+    "pml_promedio": 646.3,
+    "pml_max": 1082.09,
+    "pml_min": 488.1
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "PUEBLA",
     "nodos": 84,
-    "pml_promedio": 1076.27,
-    "pml_max": 1359.8,
-    "pml_min": 955.32
+    "pml_promedio": 624.76,
+    "pml_max": 953.07,
+    "pml_min": 499.57
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "QUERETARO",
     "nodos": 70,
-    "pml_promedio": 1082.49,
-    "pml_max": 1310.36,
-    "pml_min": 962.15
+    "pml_promedio": 631.39,
+    "pml_max": 910.54,
+    "pml_min": 508.04
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "QUINTANA ROO",
     "nodos": 47,
-    "pml_promedio": 1094.95,
-    "pml_max": 1300.61,
-    "pml_min": 948.8
+    "pml_promedio": 675.27,
+    "pml_max": 4643.33,
+    "pml_min": 505.84
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "SAN LUIS POTOSI",
     "nodos": 99,
-    "pml_promedio": 1056.86,
-    "pml_max": 1278.46,
-    "pml_min": 924.57
+    "pml_promedio": 600.84,
+    "pml_max": 866.31,
+    "pml_min": 489.63
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "SINALOA",
     "nodos": 69,
-    "pml_promedio": 578.09,
-    "pml_max": 1107.73,
-    "pml_min": 31.91
+    "pml_promedio": 471.0,
+    "pml_max": 715.22,
+    "pml_min": 310.44
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "SONORA",
     "nodos": 148,
-    "pml_promedio": 422.02,
-    "pml_max": 577.4,
-    "pml_min": 10.51
+    "pml_promedio": 391.97,
+    "pml_max": 575.54,
+    "pml_min": 173.57
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "TABASCO",
     "nodos": 51,
-    "pml_promedio": 1077.3,
-    "pml_max": 1296.59,
-    "pml_min": 976.08
+    "pml_promedio": 641.4,
+    "pml_max": 934.29,
+    "pml_min": 512.97
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "TAMAULIPAS",
     "nodos": 101,
-    "pml_promedio": 933.05,
-    "pml_max": 1125.64,
-    "pml_min": 852.87
+    "pml_promedio": 553.23,
+    "pml_max": 776.07,
+    "pml_min": 454.07
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "TLAXCALA",
     "nodos": 34,
-    "pml_promedio": 1070.49,
-    "pml_max": 1218.14,
-    "pml_min": 967.38
+    "pml_promedio": 620.26,
+    "pml_max": 847.19,
+    "pml_min": 508.44
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
     "nodos": 167,
-    "pml_promedio": 1057.51,
-    "pml_max": 1269.53,
-    "pml_min": 920.09
+    "pml_promedio": 618.54,
+    "pml_max": 895.0,
+    "pml_min": 489.06
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "YUCATAN",
     "nodos": 46,
-    "pml_promedio": 1036.98,
-    "pml_max": 1269.56,
-    "pml_min": 900.35
+    "pml_promedio": 640.29,
+    "pml_max": 930.16,
+    "pml_min": 482.09
   },
   {
     "proceso": "MTR",
     "sistema": "SIN",
     "entidad": "ZACATECAS",
     "nodos": 47,
-    "pml_promedio": 1061.62,
-    "pml_max": 1295.91,
-    "pml_min": 895.98
+    "pml_promedio": 610.57,
+    "pml_max": 866.82,
+    "pml_min": 481.4
   }
 ]

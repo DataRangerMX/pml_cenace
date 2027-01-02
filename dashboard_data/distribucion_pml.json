@@ -4,32 +4,32 @@
     "sistema": "SIN",
     "orden": 1,
     "rango": "<0",
-    "observaciones": 968,
-    "participacion": 1.64
+    "observaciones": 23,
+    "participacion": 0.04
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "orden": 2,
     "rango": "0-500",
-    "observaciones": 57922,
-    "participacion": 98.19
+    "observaciones": 58960,
+    "participacion": 99.95
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "orden": 3,
     "rango": "500-1,000",
-    "observaciones": 89,
-    "participacion": 0.15
+    "observaciones": 5,
+    "participacion": 0.01
   },
   {
     "proceso": "MDA",
     "sistema": "SIN",
     "orden": 4,
     "rango": "1,000-2,000",
-    "observaciones": 13,
-    "participacion": 0.02
+    "observaciones": 4,
+    "participacion": 0.01
   },
   {
     "proceso": "MDA",
@@ -68,24 +68,24 @@
     "sistema": "BCA",
     "orden": 2,
     "rango": "0-500",
-    "observaciones": 2413,
-    "participacion": 83.09
+    "observaciones": 2904,
+    "participacion": 100.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "orden": 3,
     "rango": "500-1,000",
-    "observaciones": 131,
-    "participacion": 4.51
+    "observaciones": 0,
+    "participacion": 0.0
   },
   {
     "proceso": "MDA",
     "sistema": "BCA",
     "orden": 4,
     "rango": "1,000-2,000",
-    "observaciones": 360,
-    "participacion": 12.4
+    "observaciones": 0,
+    "participacion": 0.0
   },
   {
     "proceso": "MDA",
@@ -145,6 +145,174 @@
   },
   {
     "proceso": "MDA",
+    "sistema": "BCS",
+    "orden": 5,
+    "rango": "2,000-5,000",
+    "observaciones": 676,
+    "participacion": 90.86
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCS",
+    "orden": 6,
+    "rango": "5,000-10,000",
+    "observaciones": 68,
+    "participacion": 9.14
+  },
+  {
+    "proceso": "MDA",
+    "sistema": "BCS",
+    "orden": 7,
+    "rango": "10,000 o más",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 1,
+    "rango": "<0",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 2,
+    "rango": "0-500",
+    "observaciones": 58796,
+    "participacion": 99.67
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 3,
+    "rango": "500-1,000",
+    "observaciones": 196,
+    "participacion": 0.33
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 4,
+    "rango": "1,000-2,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 5,
+    "rango": "2,000-5,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 6,
+    "rango": "5,000-10,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "SIN",
+    "orden": 7,
+    "rango": "10,000 o más",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 1,
+    "rango": "<0",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 2,
+    "rango": "0-500",
+    "observaciones": 2879,
+    "participacion": 99.14
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 3,
+    "rango": "500-1,000",
+    "observaciones": 25,
+    "participacion": 0.86
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 4,
+    "rango": "1,000-2,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 5,
+    "rango": "2,000-5,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 6,
+    "rango": "5,000-10,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCA",
+    "orden": 7,
+    "rango": "10,000 o más",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCS",
+    "orden": 1,
+    "rango": "<0",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCS",
+    "orden": 2,
+    "rango": "0-500",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCS",
+    "orden": 3,
+    "rango": "500-1,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
+    "sistema": "BCS",
+    "orden": 4,
+    "rango": "1,000-2,000",
+    "observaciones": 0,
+    "participacion": 0.0
+  },
+  {
+    "proceso": "MTR",
     "sistema": "BCS",
     "orden": 5,
     "rango": "2,000-5,000",
@@ -152,180 +320,12 @@
     "participacion": 100.0
   },
   {
-    "proceso": "MDA",
-    "sistema": "BCS",
-    "orden": 6,
-    "rango": "5,000-10,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MDA",
-    "sistema": "BCS",
-    "orden": 7,
-    "rango": "10,000 o más",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 1,
-    "rango": "<0",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 2,
-    "rango": "0-500",
-    "observaciones": 50610,
-    "participacion": 85.79
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 3,
-    "rango": "500-1,000",
-    "observaciones": 8382,
-    "participacion": 14.21
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 4,
-    "rango": "1,000-2,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 5,
-    "rango": "2,000-5,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 6,
-    "rango": "5,000-10,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "SIN",
-    "orden": 7,
-    "rango": "10,000 o más",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 1,
-    "rango": "<0",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 2,
-    "rango": "0-500",
-    "observaciones": 2179,
-    "participacion": 75.03
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 3,
-    "rango": "500-1,000",
-    "observaciones": 725,
-    "participacion": 24.97
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 4,
-    "rango": "1,000-2,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 5,
-    "rango": "2,000-5,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 6,
-    "rango": "5,000-10,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCA",
-    "orden": 7,
-    "rango": "10,000 o más",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCS",
-    "orden": 1,
-    "rango": "<0",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCS",
-    "orden": 2,
-    "rango": "0-500",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCS",
-    "orden": 3,
-    "rango": "500-1,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCS",
-    "orden": 4,
-    "rango": "1,000-2,000",
-    "observaciones": 0,
-    "participacion": 0.0
-  },
-  {
-    "proceso": "MTR",
-    "sistema": "BCS",
-    "orden": 5,
-    "rango": "2,000-5,000",
-    "observaciones": 674,
-    "participacion": 90.59
-  },
-  {
     "proceso": "MTR",
     "sistema": "BCS",
     "orden": 6,
     "rango": "5,000-10,000",
-    "observaciones": 70,
-    "participacion": 9.41
+    "observaciones": 0,
+    "participacion": 0.0
   },
   {
     "proceso": "MTR",
